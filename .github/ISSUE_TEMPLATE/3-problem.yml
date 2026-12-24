@@ -1,0 +1,59 @@
+name: "I found a problem"
+description: "Something broke, got stuck or was confusing (English)"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for telling us! This issue is public: please do not give away the ending or include personal details."
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened?"
+      description: "You can paste a screenshot here (Ctrl + V)."
+    validations:
+      required: true
+  - type: dropdown
+    id: chapter
+    attributes:
+      label: "Which part of the game?"
+      options:
+        - "Prologue"
+        - "Chapter 1"
+        - "Chapter 2"
+        - "Chapter 3"
+        - "Chapter 4"
+        - "Chapter 5"
+        - "Menu or options"
+        - "Not sure"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: "How were you playing?"
+      options:
+        - "Alone"
+        - "Two players"
+    validations:
+      required: true
+  - type: textarea
+    id: before
+    attributes:
+      label: "What did you do just before?"
+      description: "If you know how to make it happen again, tell us too."
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: "Which version?"
+      description: "The date on the first line of LEIA-ME.txt."
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Anything else?"
+      description: "Your computer, or the godot.log file if the game closed by itself (Windows + R, paste %APPDATA%\\Godot\\app_userdata\\ECHO\\logs)."
+    validations:
+      required: false

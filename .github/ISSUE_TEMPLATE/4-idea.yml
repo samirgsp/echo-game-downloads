@@ -1,0 +1,19 @@
+name: "I have an idea"
+description: "A suggestion to improve the game (English)"
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for the idea! This issue is public: please do not give away the ending or include personal details."
+  - type: textarea
+    id: idea
+    attributes:
+      label: "What is the idea?"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "What would it improve for you?"
+    validations:
+      required: false
