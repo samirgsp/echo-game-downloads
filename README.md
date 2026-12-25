@@ -14,7 +14,7 @@ Aventura lateral de ficção científica para uma ou duas pessoas no mesmo compu
 2. Abra `ECHO.exe`. Não instala nada.
 3. Se aparecer "O Windows protegeu o computador", clique em **Mais informações** e em **Executar assim mesmo**. O aviso surge porque o arquivo não tem assinatura digital.
 
-Precisa de Windows 10 ou 11 de 64 bits e placa de vídeo com Vulkan. O jogo está em português e inglês (F4 no menu troca o idioma).
+Precisa de Windows 10 ou 11 de 64 bits e placa de vídeo com Vulkan. O jogo está em português e inglês (F4 no menu troca o idioma). Joga-se no teclado ou com controle de Xbox ou PlayStation; os comandos estão no [guia para testar](TESTAR.md).
 
 ## Encontrou um problema?
 
@@ -22,7 +22,7 @@ O [guia para testar](TESTAR.md) explica tudo, passo a passo. Se já conhece o Gi
 
 ## English
 
-A side-view science fiction adventure for one or two people on the same computer. Extract the whole zip and open `ECHO.exe`; if Windows warns you, choose **More info**, then **Run anyway**. Needs 64-bit Windows 10 or 11 and a graphics card with Vulkan. Press F4 in the menu to switch to English. This is a test version: the [tester's guide](TESTING.md) explains how to play and [report problems](https://github.com/samirgsp/echo-game-downloads/issues/new/choose). Please do not spoil the ending.
+A side-view science fiction adventure for one or two people on the same computer. Extract the whole zip and open `ECHO.exe`; if Windows warns you, choose **More info**, then **Run anyway**. Needs 64-bit Windows 10 or 11 and a graphics card with Vulkan. Press F4 in the menu to switch to English. Play on the keyboard or with an Xbox or PlayStation controller. This is a test version: the [tester's guide](TESTING.md) explains how to play and [report problems](https://github.com/samirgsp/echo-game-downloads/issues/new/choose). Please do not spoil the ending.
 
 ---
 

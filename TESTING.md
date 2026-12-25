@@ -17,7 +17,9 @@ You need 64-bit Windows 10 or 11 and a graphics card with Vulkan.
 
 ## 2. Play
 
-Play alone, with a companion who follows your orders, or with someone else on the same keyboard.
+Play alone, with a companion who follows your orders, or with someone else on the same computer. Use the keyboard or a controller: the game shows the buttons of the device you are using.
+
+### On the keyboard
 
 | | Alone | Two players: Mara | Two players: Jonah |
 |---|---|---|---|
@@ -28,6 +30,30 @@ Play alone, with a companion who follows your orders, or with someone else on th
 | Tool | F | F | Ctrl |
 
 Alone: **T** switches character; **1** follow, **2** wait, **3** help. **Esc** pauses. **F4**, in the menu, changes the language.
+
+### On a controller (new in version 0.1.2)
+
+It works with Xbox and PlayStation controllers (DualSense and DualShock 4), by cable or Bluetooth.
+
+| | Xbox | PlayStation |
+|---|---|---|
+| Walk, climb up and down | left stick or D-pad | left stick or D-pad |
+| Jump | A | ✕ |
+| Use or hold | X | □ |
+| Tool | RB | R1 |
+| Pause | Start | Options |
+| Alone: switch character | LB | L1 |
+| Alone: follow or wait | B | ○ |
+| Alone: help | Y | △ |
+| In the menus: confirm, go back, change the language | A, B, Y | ✕, ○, △ |
+
+**With two players**, before the game begins it asks who is who: each person presses a button on their controller, or **E** (Mara) and **Enter** (Jonah) on the keyboard. Once both are in, one of you presses again to begin. Two controllers, one controller and the keyboard, or the keyboard alone all work.
+
+**Controllers have not been tested with real hardware yet**, only by simulation. If you have one, your report is especially valuable. Tell us the model, whether it was on a cable or Bluetooth, and watch for:
+
+- whether the buttons shown on screen are the ones on your controller (with Steam open, a PlayStation controller may show up as an Xbox one);
+- whether the game pauses and tells you when the controller disconnects, and goes on when you reconnect it;
+- with two players, whether each controller moves only its own character.
 
 What helps us most:
 
